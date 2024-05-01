@@ -1,1 +1,3 @@
 The [Unit Of Work-Pattern](https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application): "The repository and unit of work patterns are intended to create an abstraction layer between the data access layer and the business logic layer of an application. Implementing these patterns can help insulate your application from changes in the data store and can facilitate automated unit testing or test-driven development (TDD)."
+
+![image](https://github.com/alex289/CleanArchitecture/assets/38790209/b560f233-64e0-4de4-8ffe-dac732a0ad12)
